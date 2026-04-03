@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flower_r4sr0 Music Player</title>
+    <meta name="title" property="og:title" content="Flower_r4sr0 Music Player">
+    <meta name="description" content="Open a music file in Flower_r4sr0 Music Player it's free!">
+    <link rel="stylesheet" href="styles.css">
+    <link rel="icon" href="favicon.ico">
+</head>
+<body>
+    <header>
+        <h1>Flower_r4sr0 Music Player</h1>
+        <button id="openBtn">Open Music</button>
+        <input type="file" id="fileInput" accept="audio/*" hidden>
+    </header>
+    <div id="player">
+        <img id="albumCover" src="" alt="cover">
+        <h2 id="title">No track loaded</h2>
+        <p id="artist">Unknown artist</p>
+        <audio id="audio"></audio>
+        <div class="controls">
+            <span id="currentTime">0:00</span>
+            <input type="range" id="seekBar" value="0">
+            <span id="duration">0:00</span>
+        </div>
+        <div class="buttons">
+            <button id="playPause">▶</button>
+        </div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
